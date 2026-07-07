@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusDataVision | 校园数据可视化大屏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <div>
+        <h1>CampusDataVision</h1>
+        <p>校园数据可视化大屏</p>
+      </div>
+      <div class="time-panel">
+        <span>当前日期时间</span>
+        <strong id="currentTime">--</strong>
+      </div>
+    </header>
+
+    <section class="metrics-grid" aria-label="核心指标">
+      <article class="metric-card">
+        <span>今日访问人数</span>
+        <strong>18,426</strong>
+        <em>较昨日 +12.4%</em>
+      </article>
+      <article class="metric-card">
+        <span>教室使用率</span>
+        <strong>76.8%</strong>
+        <em>高峰时段 14:00-16:00</em>
+      </article>
+      <article class="metric-card">
+        <span>图书馆入馆人数</span>
+        <strong>4,932</strong>
+        <em>当前在馆 1,286 人</em>
+      </article>
+      <article class="metric-card">
+        <span>校园能耗指数</span>
+        <strong>82.5</strong>
+        <em>运行状态稳定</em>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="chart-card chart-wide">
+        <div class="card-title">
+          <h2>一周校园访问人数趋势</h2>
+          <span>单位：人次</span>
+        </div>
+        <div id="visitTrendChart" class="chart"></div>
+      </article>
+
+      <article class="chart-card">
+        <div class="card-title">
+          <h2>各学院活动数量</h2>
+          <span>本周统计</span>
+        </div>
+        <div id="collegeActivityChart" class="chart"></div>
+      </article>
+
+      <article class="chart-card">
+        <div class="card-title">
+          <h2>校园资源使用占比</h2>
+          <span>实时模拟</span>
+        </div>
+        <div id="resourceUsageChart" class="chart"></div>
+      </article>
+
+      <article class="chart-card">
+        <div class="card-title">
+          <h2>校园运行状态</h2>
+          <span>综合评估</span>
+        </div>
+        <div id="operationRadarChart" class="chart"></div>
+      </article>
+
+      <article class="info-card">
+        <div class="card-title">
+          <h2>今日待办 / 运行状态</h2>
+          <span id="updateTime">数据更新时间：--</span>
+        </div>
+        <ul class="status-list">
+          <li><span class="status-dot normal"></span>教学楼门禁系统运行正常</li>
+          <li><span class="status-dot normal"></span>图书馆预约座位余量充足</li>
+          <li><span class="status-dot warning"></span>晚间操场活动人数预计偏高</li>
+          <li><span class="status-dot normal"></span>宿舍区能耗处于合理区间</li>
+        </ul>
+        <p class="project-note">
+          本大屏使用模拟数据展示校园访问、活动、资源和运行状态，适用于小学期生产实习下午直播数据可视化任务展示。
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
